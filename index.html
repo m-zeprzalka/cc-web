@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uniwersytet Civitas - Przyszłość zaczyna się tutaj</title>
+    <meta
+      name="description"
+      content="Uniwersytet Civitas - 25 lat tradycji, nowoczesne podejście. Studia w Warszawie."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "civitas-navy": "#0f172a", // Deep Navy Blue (Slate-900 equivalent context)
+              "civitas-blue": "#1e3a8a", // Brighter Navy
+              "civitas-grey": "#f8fafc", // Very light grey background
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            },
+            boxShadow: {
+              soft: "0 10px 40px -10px rgba(0,0,0,0.08)",
+            },
+          },
+        },
+      }
+    </script>
+
+    <style>
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Custom selection color for premium feel */
+      ::selection {
+        background-color: #1e3a8a;
+        color: white;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-slate-800 bg-white antialiased">
+    <nav
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+          <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
+            <svg
+              class="h-10 w-10 text-civitas-navy"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 2L1 7l11 5 9-4.09V17h2V7L12 2zm1 10.93L13 19h-2v-6.07l-9-4.09v8.26C2 19.34 5.34 22 12 22s10-2.66 10-4.9V8.84l-9 4.09z"
+              />
+            </svg>
+            <div>
+              <span
+                class="block font-serif text-xl font-bold text-civitas-navy leading-none tracking-tight"
+                >CIVITAS</span
+              >
+              <span
+                class="block text-[10px] uppercase tracking-widest text-slate-500 font-semibold"
+                >Uniwersytet</span
+              >
+            </div>
+          </div>
+
+          <div class="hidden md:flex items-center space-x-8">
+            <div
+              class="flex items-center space-x-6 pr-8 border-r border-slate-200"
+            >
+              <a
+                href="#"
+                class="text-sm font-medium text-slate-500 hover:text-civitas-blue transition-colors duration-200"
+                >E-Dziekanat</a
+              >
+              <a
+                href="#"
+                class="text-sm font-medium text-slate-500 hover:text-civitas-blue transition-colors duration-200"
+                >Plan zajęć</a
+              >
+            </div>
+
+            <div class="flex items-center space-x-6">
+              <a
+                href="#"
+                class="text-base font-medium text-slate-800 hover:text-civitas-blue transition-colors"
+                >Oferta</a
+              >
+              <a
+                href="#"
+                class="text-base font-medium text-slate-800 hover:text-civitas-blue transition-colors"
+                >Rekrutacja</a
+              >
+              <a
+                href="#"
+                class="px-5 py-2.5 bg-civitas-navy text-white text-sm font-medium rounded-full hover:bg-civitas-blue transition-colors shadow-lg shadow-blue-900/20"
+              >
+                Aplikuj online
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-center md:hidden">
+            <button
+              type="button"
+              class="text-slate-500 hover:text-civitas-navy focus:outline-none"
+              aria-label="Otwórz menu"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="relative bg-civitas-grey pt-16 pb-24 lg:pt-32 lg:pb-40 overflow-hidden"
+    >
+      <div
+        class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 opacity-5"
+      >
+        <svg
+          viewBox="0 0 200 200"
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-[800px] h-[800px]"
+        >
+          <path
+            fill="#0F172A"
+            d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.7C91.4,-34.4,98.1,-19.7,95.8,-6.2C93.5,7.4,82.1,19.8,71.2,30.6C60.3,41.4,49.8,50.6,38.4,58.3C27,66,14.8,72.2,1.3,70C-12.2,67.7,-27,57.1,-39.8,47.3C-52.6,37.5,-63.4,28.5,-70.6,16.8C-77.8,5.1,-81.4,-9.4,-77.4,-22.4C-73.4,-35.4,-61.8,-46.9,-49.4,-54.6C-37,-62.4,-23.9,-66.3,-10.3,-68.2C3.3,-70.1,16.9,-70,30.5,-83.6L44.7,-76.4Z"
+            transform="translate(100 100)"
+          />
+        </svg>
+      </div>
+
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 grid lg:grid-cols-2 gap-12 items-center"
+      >
+        <div class="max-w-2xl">
+          <span
+            class="inline-block py-1 px-3 rounded-full bg-blue-100 text-civitas-blue text-xs font-bold tracking-wider uppercase mb-6"
+          >
+            Rekrutacja 2025/2026 otwarta
+          </span>
+
+          <h1
+            class="font-serif text-5xl lg:text-7xl font-bold text-civitas-navy leading-tight mb-6"
+          >
+            Przyszłość <br />
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-civitas-navy to-blue-600"
+              >zaczyna się tutaj.</span
+            >
+          </h1>
+
+          <p class="text-lg text-slate-600 mb-10 leading-relaxed max-w-lg">
+            Łączymy 25 lat tradycji akademickiej z technologią jutra. Dołącz do
+            społeczności Uniwersytetu Civitas i zdobywaj praktyczne umiejętności
+            w sercu Warszawy.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4" id="buttons-variant-a">
+            <a
+              href="#"
+              class="inline-flex justify-center items-center px-8 py-4 text-base font-semibold text-white bg-civitas-navy rounded-full shadow-soft hover:bg-civitas-blue hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+            >
+              Znajdź kierunek
+              <svg
+                class="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="inline-flex justify-center items-center px-8 py-4 text-base font-semibold text-civitas-navy bg-white border border-slate-200 rounded-full hover:bg-slate-50 transition-colors duration-300"
+            >
+              Umów spotkanie
+            </a>
+          </div>
+        </div>
+
+        <div class="relative mt-10 lg:mt-0">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+              alt="Studenci Uniwersytetu Civitas podczas pracy grupowej"
+              class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <div
+            class="absolute -bottom-6 -left-6 bg-white p-6 rounded-lg shadow-xl hidden md:block max-w-xs"
+          >
+            <div class="flex items-center gap-3 mb-2">
+              <div class="flex text-yellow-400">★★★★★</div>
+              <span class="font-bold text-civitas-navy">4.9/5</span>
+            </div>
+            <p class="text-sm text-slate-500">
+              Ocena satysfakcji studentów w rankingu Perspektywy 2024.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="py-24 bg-white" id="features">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="font-serif text-4xl font-bold text-civitas-navy mb-4">
+            Dlaczego Civitas?
+          </h2>
+          <p class="text-lg text-slate-600">
+            Tworzymy środowisko, w którym wiedza spotyka się z praktyką, a
+            ambicja z możliwościami.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-12">
+          <div
+            class="group p-8 rounded-2xl bg-white border border-slate-100 hover:border-blue-100 hover:shadow-soft transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-civitas-blue mb-6 group-hover:scale-110 transition-transform duration-300"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-civitas-navy mb-3">
+              Tech-Savvy Education
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              Korzystamy z najnowszych narzędzi cyfrowych. Sale VR, laboratoria
+              AI i hybrydowy model nauczania to u nas standard, nie nowinka.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-2xl bg-white border border-slate-100 hover:border-blue-100 hover:shadow-soft transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-civitas-blue mb-6 group-hover:scale-110 transition-transform duration-300"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-civitas-navy mb-3">
+              Praktyczne Podejście
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              70% kadry to praktycy biznesu. Realizujesz projekty dla
+              prawdziwych klientów jeszcze w trakcie studiów. Buduj portfolio,
+              nie tylko CV.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-2xl bg-white border border-slate-100 hover:border-blue-100 hover:shadow-soft transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-civitas-blue mb-6 group-hover:scale-110 transition-transform duration-300"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-civitas-navy mb-3">
+              Prestiż i Tradycja
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              Dyplom Uniwersytetu Civitas to znak jakości rozpoznawalny przez
+              pracodawców w Polsce i Europie od ćwierć wieku.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-civitas-navy text-white relative overflow-hidden">
+      <div
+        class="absolute inset-0 opacity-10"
+        style="
+          background-image: radial-gradient(#4b5563 1px, transparent 1px);
+          background-size: 30px 30px;
+        "
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <h2 class="font-serif text-4xl font-bold mb-16 text-center">
+          Głosy Absolwentów
+        </h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-xl border border-white/10 hover:bg-white/15 transition-colors duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt="Anna Kowalska"
+                class="w-12 h-12 rounded-full border-2 border-blue-400"
+              />
+              <div>
+                <p class="font-bold text-white">Anna Kowalska</p>
+                <p class="text-sm text-blue-200">UX Designer @ Google</p>
+              </div>
+            </div>
+            <blockquote class="text-slate-300 italic leading-relaxed">
+              "Civitas dał mi nie tylko teorię, ale przede wszystkim mindset.
+              Zajęcia z design thinking zmieniły moje podejście do rozwiązywania
+              problemów."
+            </blockquote>
+          </div>
+
+          <div
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-xl border border-white/10 hover:bg-white/15 transition-colors duration-300"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt="Marek Nowak"
+                class="w-12 h-12 rounded-full border-2 border-blue-400"
+              />
+              <div>
+                <p class="font-bold text-white">Marek Nowak</p>
+                <p class="text-sm text-blue-200">CEO Startupu Tech</p>
+              </div>
+            </div>
+            <blockquote class="text-slate-300 italic leading-relaxed">
+              "Wsparcie inkubatora uczelnianego było kluczowe. Tutaj nauczyłem
+              się, jak przekuć pomysł w działający biznes."
+            </blockquote>
+          </div>
+
+          <div
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-xl border border-white/10 hover:bg-white/15 transition-colors duration-300 hidden lg:block"
+          >
+            <div class="flex items-center gap-4 mb-6">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80"
+                alt="Julia Wiśniewska"
+                class="w-12 h-12 rounded-full border-2 border-blue-400"
+              />
+              <div>
+                <p class="font-bold text-white">Julia Wiśniewska</p>
+                <p class="text-sm text-blue-200">Dziennikarka @ Onet</p>
+              </div>
+            </div>
+            <blockquote class="text-slate-300 italic leading-relaxed">
+              "Warsztaty w newsroomie uczelni przygotowały mnie do pracy pod
+              presją czasu. Civitas to prawdziwa szkoła życia zawodowego."
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-slate-900 border-t border-slate-800 py-12">
+      <div class="max-w-7xl mx-auto px-6 text-center text-slate-500 text-sm">
+        <p>&copy; 2025 Uniwersytet Civitas. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+  </body>
+</html>
